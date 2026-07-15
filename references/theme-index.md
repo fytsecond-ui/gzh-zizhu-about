@@ -17,6 +17,7 @@
 | 国美·水墨清韵 | `#1A1A1A` 浓墨（配朱砂 `#C23B22`） | 深度随笔、文化评论、艺术鉴赏、读书笔记（水墨五色、极致留白、宣纸质感，中文大写编号，全篇仅 1~2 处朱砂红印章点缀） | `references/theme-ink-elegance.md` | `border-bottom:1.5px solid #B8B0A8;font-weight:500;` |
 | 国美·朱印雅致 | `#B5412B` 朱红 | 文化评论、国学导读、品牌故事、匠人记（印章文化为核心视觉语言，朱红方框编号，暖白底+少量朱红，典雅庄重有仪式感） | `references/theme-vermillion-seal.md` | `border-bottom:1.5px solid #D4A69A;font-weight:500;` |
 | 国美·青石幽蓝 | `#3B6B8A` 石青（配暖铜 `#C49A6C`） | 深度思考、知识分享、人文社科、学术札记（青瓷/石青色系，冷调幽静，圆点编号，暖铜点缀收尾，文人气质） | `references/theme-azure-stone.md` | `border-bottom:1.5px solid #A0BCC8;font-weight:500;` |
+| 墨·境 | `#0D0D0D` 焦墨（配金铜 `#A8885A`） | 深度随笔、文化评论、艺术鉴赏、展览评介（美术馆画册级水墨美学，墨分五色体系，墨底反白大卡，96px 超大留白，全篇最高级） | `references/theme-ink-realm.md` | `border-bottom:1.5px solid #D6D6D6;font-weight:500;color:#333333;` |
 
 ## 选择建议
 
